@@ -1,5 +1,7 @@
 # AquaPure (Califnco Round 1)
 
+> Built as the Round 1 assignment for the Califnco interview process (see [ASSIGNMENT.md](ASSIGNMENT.md)).
+
 AquaPure is a store for water purifiers and spare parts. The repo has four parts:
 
 - an **Android app** (Expo) for customers and dealers;
